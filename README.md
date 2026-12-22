@@ -1,5 +1,9 @@
 # Novas
 
+> [!NOTE]
+> Novas is no longer available. The website (novasportal.vercel.app) was shut down in December 2026,
+> and this repository is kept only as a reference.
+
 Novas is an open-source news reader built with [Next.js](https://nextjs.org/) and
 [Tailwind CSS](https://tailwindcss.com/). It merges headlines from several news APIs
 ([News API](https://newsapi.org/), [NewsData.io](https://newsdata.io/) and [GNews](https://gnews.io/))
